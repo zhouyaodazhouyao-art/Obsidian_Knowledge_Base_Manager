@@ -1,0 +1,8 @@
+.venv/
+.dev-deps/
+.pytest_cache/
+.test-tmp*/
+__pycache__/
+*.py[cod]
+build/
+dist/
